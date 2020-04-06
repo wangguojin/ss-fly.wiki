@@ -206,14 +206,14 @@ MAC OS客户端配置
 
 安卓客户端配置
 下载apk安装好后，打开影梭客户端，点击主界面左上角的编辑按钮（铅笔形状）：
-
+![](https://github.com/flyzy2005/oss/raw/master/imgs/ss-client/shadowsocks-android.png)
 
 
 在shadowsocks安卓客户端的配置中填入相应配置信息，其中，功能设置中，路由改成如上图所示，其他都可以默认。
 
 苹果客户端配置
 shadowsocks苹果客户端经常会被App Store下架，可以在App Store搜索关键字shadowsock或者wingy，找到一个软件截图中包括填写ip，加密方式，密码的软件一般就是对的了（目前可以用的是FirstWingy）。当然，你也可以下载PP助手，之后在PP助手上下载Wingy（Wingy支持ssr）或者shadowrocket（shadowrocket支持ssr）。
-
+![](https://github.com/flyzy2005/oss/raw/master/imgs/ss-client/shadowsocks-ios.png)
 
 
 总结
